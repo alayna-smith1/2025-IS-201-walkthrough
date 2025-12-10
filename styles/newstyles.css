@@ -1,0 +1,45 @@
+body{
+    background-color:lightskyblue;
+    color: darkred;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+h1{
+    font-size:36px;
+    color:black;
+    text-align:center;
+    font-family:'Courier New', Courier, monospace;
+    font-weight:bold;
+
+}
+
+h2{
+    color:blue;
+    text-decoration: underline;
+    font-weight:bold;
+    text-align:center;
+}
+
+p{
+    font-size:25px;
+    color: darkred;
+
+}
+
+h3{
+    color:black;
+    text-align:left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px
+
+}
+
+#purpleparagraph{
+    color: blueviolet;
+}
+
+.pretty{ 
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:chartreuse;
+}
